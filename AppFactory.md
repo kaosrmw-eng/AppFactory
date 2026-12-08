@@ -1,6 +1,6 @@
 # AppFactory for iPhone and iPad
 
-**Standalone agent edition · Version 1.0.0 · Rich Washburn**  
+**Standalone agent edition · Version 1.0.1 · Rich Washburn**  
 Attach this file to a chat. Try “Use AppFactory to help me explore an idea and build the first version I can try.” The workflows and worksheets are included below. Your agent can use the tools available in your own project.
 
 Meet the owner at their current milestone. Speak in terms of what people can do with the product. Use the owner's tools, accounts, brand and budget. The author's metadata identifies the skill creator and belongs only to this package.
@@ -279,13 +279,26 @@ Date each observation. Extend the project's existing release notes when possible
 Record outstanding decisions, the owner and the exact success condition. For a launched product, include relevant dependency renewals, cost basis, support owner and authorized diagnostic sources. Link to an access-controlled credential store by reference only. Record scope and audience before posting a public link or sending invitations.
 
 
-## Rights notice
+## License
 
-AppFactory for iPhone and iPad
-Copyright © 2026 Rich Washburn. All rights reserved.
+MIT License
 
-No public open-source license has been granted for this skill package.
-For permissions beyond those expressly granted by the author, contact
-Rich Washburn through https://www.richwashburn.com.
+Copyright (c) 2026 Rich Washburn
 
-This notice applies to the AppFactory skill materials.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

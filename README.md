@@ -2,7 +2,7 @@
 
 An AI agent playbook for turning an app idea into a working prototype, testing it, and preparing it for TestFlight and the App Store.
 
-Created by [Rich Washburn](https://www.richwashburn.com). Version 1.0.0.
+Created by [Rich Washburn](https://www.richwashburn.com). Version 1.0.1.
 
 ## Download
 
@@ -19,6 +19,8 @@ For a skill-capable coding agent, extract **apple-app-delivery.zip** and place t
 
 The playbook covers idea refinement, prototyping, native development, device testing, review preparation, companion websites, illustrated guides, TestFlight, App Store delivery, and maintenance. Available capabilities depend on your agent and tools; native Apple builds require an accessible Mac with Xcode, and store distribution requires your own authorized Apple Developer account.
 
-## Rights
+## License
 
-The original files are provided unchanged. Copyright © 2026 Rich Washburn. All rights reserved. See the rights notice in AppFactory.md and the LICENSE inside the ZIP. Public availability does not change the package's existing license.
+[MIT License](LICENSE) · Copyright (c) 2026 Rich Washburn.
+
+Use, modify, share, and sell these materials, including commercially. Keep the copyright and license notice with copies or substantial portions. The materials are provided without warranty.
