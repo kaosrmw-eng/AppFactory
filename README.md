@@ -1,26 +1,32 @@
 # AppFactory for iPhone and iPad
 
-An AI agent playbook for turning an app idea into a working prototype, testing it, and preparing it for TestFlight and the App Store.
+**2.0.0 · Vatican Assassin Edition** · [Rich Washburn](https://www.richwashburn.com) · [MIT](LICENSE)
 
-Created by [Rich Washburn](https://www.richwashburn.com). Version 1.0.1.
+Bring an idea or an existing app. Give your agent one real task a customer should be able to finish. AppFactory takes that task through a prototype, a tested build, an illustrated website, TestFlight, App Review and release. The same example ties the demo, help, screenshots and store listing together.
 
-## Download
+## Choose a download
 
-- **[Download AppFactory.md](https://github.com/kaosrmw-eng/AppFactory/raw/refs/heads/main/AppFactory.md)** — one self-contained document to attach to a chat.
-- **[Download the installable skill ZIP](https://github.com/kaosrmw-eng/AppFactory/raw/refs/heads/main/apple-app-delivery.zip)** — the complete `apple-app-delivery` skill, references, and worksheets.
+| How you work | What to use |
+| --- | --- |
+| Attach a document to a chat | [Download AppFactory.md](https://github.com/kaosrmw-eng/AppFactory/raw/refs/heads/main/AppFactory.md) · [Read online](AppFactory.md) |
+| Install a reusable skill in Codex, Claude Code or another compatible agent | [Download apple-app-delivery.zip](https://github.com/kaosrmw-eng/AppFactory/raw/refs/heads/main/apple-app-delivery.zip) · [Installation and optional checks](apple-app-delivery/README.md) |
 
-## Get started
+## Try a full run
 
-Attach **AppFactory.md** to your AI chat and try:
+> Use AppFactory to take my idea for ____ from the first useful interaction through launch. Start with what you can learn from this project. Build and test one complete example, then use it for the demo, store assets and illustrated help. Give me a choice between Base44 and OpenAI Sites. Prepare the release and show me what you verified. Ask for any missing decisions before spending money, publishing, inviting testers or submitting to Apple.
 
-> Use AppFactory to help me explore an idea and build the first version I can try.
+For an update, try “Use AppFactory to pick up the latest released build, fix ____, test an in-place upgrade and prepare the update for review. Stop before submission.”
 
-For a skill-capable coding agent, extract **apple-app-delivery.zip** and place the entire **apple-app-delivery** folder in a skills directory supported by your agent. Keep `SKILL.md`, `references`, `assets`, and the other package files together. See the README inside the ZIP for installation details.
+## What a full run delivers
 
-The playbook covers idea refinement, prototyping, native development, device testing, review preparation, companion websites, illustrated guides, TestFlight, App Store delivery, and maintenance. Available capabilities depend on your agent and tools; native Apple builds require an accessible Mac with Xcode, and store distribution requires your own authorized Apple Developer account.
+1. **One working task.** Identify the person, first useful result and biggest risk. Build the complete interaction and test saving, reopening and recovery where relevant.
+2. **A recognizable product.** Carry the app’s name, icon, visual language, real controls and sample content through its [design and launch materials](apple-app-delivery/references/product-and-launch.md).
+3. **A companion website.** Choose **Base44** or **OpenAI Sites**. Both deliver a landing page, an illustrated How-to using real test and demo captures, Support and Privacy. Check the [website playbook](apple-app-delivery/references/website-and-guides.md) for the build, publication and mobile checks.
+4. **Evidence for review.** Test the release on hardware. Prepare a [physical-device walkthrough and seven reviewer answers](apple-app-delivery/references/review-demo.md), store screenshots, privacy disclosures, beta instructions and a verified submission record.
+5. **Launch and maintenance.** Verify availability, activate the store link, test support, record what shipped and use that record to start the next update.
 
-## License
+AppFactory is a playbook for an agent with access to your tools. You supply the project, accounts and decisions. Native builds need a Mac with Xcode. Physical tests need a device. Hosting and distribution use your authorized accounts. A limited chat can still produce a brief, scripts, copy and a handoff. No script here spends money, deploys a site or submits an app.
 
-[MIT License](LICENSE) · Copyright (c) 2026 Rich Washburn.
+## Maintain this project
 
-Use, modify, share, and sell these materials, including commercially. Keep the copyright and license notice with copies or substantial portions. The materials are provided without warranty.
+Edit [the skill source](apple-app-delivery/SKILL.md) and its linked files. Run `python3 tools/build.py` to regenerate both downloads, then `python3 tools/build.py --check` and `python3 tools/test.py` with Python 3.9 or newer. Commit the source and both outputs together. [Changes](apple-app-delivery/CHANGELOG.md)

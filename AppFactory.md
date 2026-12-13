@@ -1,9 +1,16 @@
 # AppFactory for iPhone and iPad
 
-**Standalone agent edition · Version 1.0.1 · Rich Washburn**  
-Attach this file to a chat. Try “Use AppFactory to help me explore an idea and build the first version I can try.” The workflows and worksheets are included below. Your agent can use the tools available in your own project.
+**Version 2.0.0 · Vatican Assassin Edition · Rich Washburn**
+
+Attach this document to your agent. Try “Use AppFactory to take my idea through launch. Start with one real example and carry it through testing, the website and App Review.” All workflows and worksheets follow. Use the manual checks in this edition.
 
 Meet the owner at their current milestone. Speak in terms of what people can do with the product. Use the owner's tools, accounts, brand and budget. The author's metadata identifies the skill creator and belongs only to this package.
+
+## Full run or a single milestone
+
+For a full run, carry the product through all six phases below. Do the work available in this environment. Give the owner a result they can try at each meaningful change. Avoid a new approval request for every phase. For a narrower goal, start at the relevant phase and stop at the requested destination.
+
+Keep one dated [release record](#release-record) with scope, decisions, evidence and next actions. On resume, check real files, installed builds, hosted revisions and Apple status before repeating a write. If a permission prompt expired, check what actually landed. Retry only the missing authorized action with a fresh request. An expired prompt supplies no new authority.
 
 ## Start the conversation
 
@@ -14,11 +21,11 @@ Meet the owner at their current milestone. Speak in terms of what people can do 
 ## Move from conversation to working software
 
 1. **Define the smallest useful result.** Capture the user, their real task, the outcome, the first version and what can wait. Compare native, web and hybrid options when the choice is open. Identify the riskiest assumption and a cheap way to test it. When payment, identity, data collection or essential hardware shapes the design, run the applicable review preflight rows now. Use the [idea workshop](#idea-workshop-and-first-prototype) and the [product brief](#product-brief) as needed.
-2. **Build one complete path.** When implementation is in scope, scaffold or reuse the project, build the path through its normal UI, then show it working with sample data. For Apple builds, use [native development and device testing](#native-development-and-device-testing). If only brainstorming was requested, stop at the agreed concept or prototype brief.
+2. **Build one complete path.** Apply [product design and launch materials](#from-prototype-to-launch-materials) to the first interaction, icon, accessibility and copy. When implementation is in scope, scaffold or reuse the project, build the path through its normal UI, then show it working with sample data. For Apple builds, use [native development and device testing](#native-development-and-device-testing). If only brainstorming was requested, stop at the agreed concept or prototype brief.
 3. **Iterate with the owner.** Give them a short task to try. Ask what felt slow, unclear or missing. Turn the feedback into one observable acceptance check, make the change and replay the earlier journey. Update the brief when a product decision changes. If the prototype is enough for today's goal, hand it over at that point.
-4. **Prepare for other people.** Screen the chosen design using [review preflight](#review-preflight) before committing to accounts, payments, sensitive data or essential hardware. Use the [website and illustrated guide playbook](#companion-website-and-illustrated-guides) when teaching users or preparing a listing. Reuse a representative journey across the beta, support articles and screenshots.
-5. **Distribute to the requested audience.** Follow [Apple distribution](#testflight-and-app-store-distribution). Track device builds, internal testing, external review, invitations, public review and public availability independently. Default a new store submission to manual release unless the owner chooses automatic release.
-6. **Operate and hand off.** Use the [maintenance playbook](#maintain-a-published-product) and adapt the [release record](#release-record) to the project's existing docs. Report exact build, destination, observed result and outstanding decision. Keep the next agent's starting point current.
+4. **Prepare for other people.** Screen the chosen design using [review preflight](#review-preflight) before committing to accounts, payments, sensitive data or essential hardware. Use the [capture worksheet](#capture-worksheet) for real images from tests and the physical demo. For a full launch, offer **Base44 or OpenAI Sites** and follow the [website and illustrated guide playbook](#companion-website-and-illustrated-guides). Deliver Home, illustrated How-to, Support and Privacy. Verify public access, real contact, accurate data practices and every illustrated step. Use one example across help, launch assets, beta and store screenshots.
+5. **Distribute to the requested audience.** Follow [Apple distribution](#testflight-and-app-store-distribution). Before Add for Review on every public submission, run the [physical-device demo and seven-answer workflow](#record-the-app-review-demo-before-submission). Keep private reviewer materials separate from public assets. Track device builds, internal testing, external review, invitations, public review and public availability independently. Default a new store submission to manual release unless the owner chooses automatic release.
+6. **Operate and hand off.** Use the [maintenance playbook](#maintain-a-published-product) and adapt the [release record](#release-record) to the project's existing docs. After release, verify the storefront, activate the download links and retest the site and main task. Report exact build, destination, observed result and outstanding decision. Keep the next agent's starting point current.
 
 ## Authority follows the project
 
@@ -30,7 +37,6 @@ Meet the owner at their current milestone. Speak in terms of what people can do 
 | Recovery | On a timeout, inspect the remote state before retrying a mutation. Preserve production data and security settings. Resolve an ambiguous account, destructive operation or scope change with the owner before acting. Continue independent local work while waiting. |
 
 If the environment lacks a capability, say exactly which milestone is affected and perform the useful work that is available. An entire project does not need to wait for a domain, a developer membership or a connected phone.
-
 
 ## Idea workshop and first prototype
 
@@ -54,7 +60,6 @@ If the environment lacks a capability, say exactly which milestone is affected a
 
 **Demo and revise.** Show one screenshot or running interaction and a plain-language result, for example “I recorded a note for Act II, closed the app, and found it under Act II after reopening.” Offer one meaningful iteration, such as faster capture versus easier retrieval. Record what the owner chose, why, and what would demonstrate improvement. When moving toward beta, choose the target audience and one task whose success a tester can describe.
 
-
 ## Product brief
 
 Use a working name. Fill what is known and record assumptions the owner can correct.
@@ -70,6 +75,11 @@ Use a working name. Fill what is known and record assumptions the owner can corr
 | Native, web or combined approach and why | |
 | Business model, dependencies, costs or unresolved review questions | |
 | Riskiest assumption and cheapest experiment | |
+| Product name, icon, voice, visual direction and rights | |
+| One sample journey for tests, demo, guide and store | |
+| Companion website choice (Base44 / OpenAI Sites / existing), project and audience | |
+| Home, illustrated How-to, Support contact and Privacy owner | |
+| Intended milestone, beta audience, release mode and existing authority | |
 
 ### First iteration
 
@@ -78,7 +88,6 @@ Write the entry point, user action and expected result. Name the sample data and
 ### Next decision
 
 Record the feedback, chosen change, and one acceptance check. Name the requested destination for this iteration.
-
 
 ## Review preflight
 
@@ -96,6 +105,38 @@ Run this screen while a design can still change and revisit affected rows before
 
 For unresolved items, identify which milestone is affected. A missing vendor retention answer can hold a public disclosure while local work proceeds. Make a separate assessment for any external test handling real user data. [Apple privacy manifests](https://developer.apple.com/documentation/bundleresources/privacy-manifest-files) · [App Privacy details](https://developer.apple.com/app-store/app-privacy-details/)
 
+## From prototype to launch materials
+
+### Design the first useful minute
+
+Describe a real moment before sketching screens. What does the user bring, what do they do with one hand, and what tells them they are done? Set a measurable test for that moment. For example, a stage manager can save a note against a scene, quit, then recover it at the next rehearsal without typing the scene name again. Replace the example with the owner's task.
+
+- Sketch the launch state, primary action, result and recovery. When two designs differ materially, compare them on the same task. Prototype the uncertain gesture, hardware or service first.
+- Choose a working name, a plain-language promise, app icon, type hierarchy, light and dark colors, spacing and an illustration style. Verify name availability and rights before committing to a public identity. Store editable artwork and export sizes separately. Test recognition at icon size.
+- Use familiar platform controls and legible labels. Test the keyboard, back navigation, large text, VoiceOver reading order, contrast, motion preferences, interrupted work and permission denial. On iPad, check narrow and wide layouts. Record missing coverage.
+- Walk a first-time user through the normal interface. Fix the point where they need verbal help. Repeat with the same fictional example and record the result in the brief.
+
+### Turn one tested journey into a launch kit
+
+Choose example content that makes a visible change. Give it an ID. Use the same example when testing, filming the device demo, illustrating help and exporting store images. Keep the customer's words and the actual button labels. A reviewer may need setup details a shopper never needs.
+
+| Audience | Produce | Check |
+| --- | --- | --- |
+| New visitor | Short outcome headline, one supporting sentence, a working action and one visual that demonstrates the value | Can a visitor identify the input, action and result on a small screen? |
+| First-time user | Numbered guide with real captures, one recovery tip and a direct support link | Have someone follow it without coaching. Rehearse it yourself if independent testing is unavailable and record that limit. |
+| Tester | Install instructions, a task, expected result, known limits and feedback route | Verify the right build and audience before invitation. |
+| App Store visitor | Name, subtitle, promotional text, description, keywords, category, localized screenshots, support, privacy and marketing URLs, version changes | Check current field limits and screenshot sizes in App Store Connect. Support every claim with a test. |
+| Reviewer | Private contact, access details, physical-device video and reproducible notes | Play the final file, confirm the selected build, save and recheck. |
+| Launch audience | Favicon, social preview, landscape and square exports, concise launch post, short demo clip if useful | Inspect the preview at actual size. Keep reviewer credentials, real contacts and private links out. Publish only within the agreed scope. |
+
+Create copy and assets in the project. Keep originals private and separate public exports by locale and device. Use the current app icon and approved store artwork. Avoid unverified rankings, quotes, prices, availability or invented screenshots. Recheck translations against visible controls.
+
+### Run launch day
+
+1. Before release, keep the guide or an authorized beta as the main action. Confirm support routing, policy, service capacity, release settings and the person responsible for issues.
+2. After authorized release, verify the intended storefront and app ID. Switch all download links to the verified listing. Test from a phone and desktop in a fresh session. Record any regional delay.
+3. Install the public build when available. Repeat the core task and follow the guide. Check any receiver, existing data and support channel. Preserve the previous site revision and record the tested recovery path.
+4. Hand off the links, what changed, known limits, reported issues and next check. For a failed rollout, document impact, pause affected outreach and assess the available recovery options with the owner.
 
 ## Native development and device testing
 
@@ -106,7 +147,7 @@ Read the new project's brief, repository instructions, build scripts and latest 
 | Native project and toolchain | Locate the workspace or project, shared scheme, app target, dependency manager, full Xcode installation, installed SDKs and simulator runtimes. | Use the project's normal build entry point. On a machine without Xcode, use an authorized Mac or macOS CI runner for native work. The web and documentation work can proceed elsewhere. |
 | Signing and Apple access | Inspect Release settings for all embedded targets. Verify the intended team in Xcode and the account's access to the app in App Store Connect separately. Check whether an eligible archive or processed build already exists. | Select the correct app, reuse an eligible build, or choose a new build number. Similar display names are common across teams. Match bundle ID, team and version. |
 | Test equipment | Inventory physical devices and simulators separately. Record device family, OS, orientation and, where applicable, active display. Ask which physical device the owner intends to update if ambiguous. | Decide which flows need real hardware and which can be automated. |
-| Website and domain (when relevant) | Look for the existing host and project configuration. For Base44, discover its CLI, connector or an authorized editor session. Identify the workspace, app ID, preview, published URL, desired public domain and DNS owner. | Update the intended site. Create one only when the project needs a new site. A working editor session alone establishes no DNS access. |
+| Website and domain (when relevant) | Look for the existing host and project configuration. Offer Base44 and OpenAI Sites for a new site. Identify the selected workspace, project or Site ID, preview, production revision, visibility, canonical URL and DNS owner. | Update the intended site. Create one only when the project needs a new site. A working editor session alone establishes no DNS access. |
 | Browser and media | Discover the project's browser tests, Playwright or an equivalent browser driver, XCUITest, simulator capture and an image inspector such as Preview or `sips`. | Choose a repeatable capture path and an independent signed-out browser for acceptance tests. |
 | Release decisions | Find the product name, supported device families, languages, support destination, business owner, beta audience, and public release preference. Obtain pricing, rights or territory decisions when the relevant milestone needs them. | Avoid importing another project's brand, contacts, disclosures, pricing or invitation list. |
 
@@ -156,43 +197,79 @@ xcrun devicectl device process launch --device "$DEVICE_ID" "$BUNDLE_ID"
 
 Use Xcode's signing/provisioning workflow if the device profile needs updating. Device registration can consume a team device slot. Confirm the team and authority for registration if still open. Leave trust, unlock, passcode and Developer Mode prompts to the person holding the device. Prefer an in-place install for upgrade testing. An XCTest runner can appear as a second app with a generic icon. If cleanup is requested, identify the runner by its own bundle ID before removing it.
 
+During the passing run, save the starting screen, each significant action and the result for the illustrated guide. Record the build and test case. Repeat the same task in the physical demo and mark useful frames.
+
 Test interfaces at their actual sizes, including small phones, supported iPad layouts, keyboard or stylus modes, rotation, and alternate displays relevant to the app. Record **installed**, **launched** and **workflow passed** separately for each device. A launch check on a tablet does not establish that its primary workflow passed.
 
+## Capture worksheet
+
+Use one row per illustrated instruction for each relevant layout and language. Copy this into the project's private working notes. Keep original recordings, test bundles, reviewer accounts and personal information out of public source control.
+
+App / version / build · test run · device / OS / display · orientation · locale · sample ID · recording ID
+
+| Step | Exact action | Expected visible result | Test attachment or demo timecode | Public image file | Caption and alt text | Destinations checked |
+| --- | --- | --- | --- | --- | --- | --- |
+| Start | | | | | | |
+| Key interaction | | | | | | |
+| Finish | | | | | | |
+
+- Confirm the clean original and public derivative show the same state. Check every image for private information, legibility, rights, cropping and current labels.
+- Use actual screenshots from passing tests or verified frames from the physical demonstration. Include extra steps for setup, alternate layouts, permissions, recovery and a receiver when relevant.
+- Record the deployed guide link and test date. Check images at reading size on the smallest supported screen. Repeat the walkthrough from scratch with the published instructions.
+- Link each reused image to the in-app help, web step, store export or public demo it supports. Replace affected derivatives together when a feature changes.
 
 ## Companion website and illustrated guides
 
-For a distribution-only project, prioritize a publicly reachable support resource with usable contact information and a privacy policy that matches the app. A marketing site, custom domain and support case system are separate scope choices. For a full product site, use the sections below. If a host already exists, keep its deployment process, access controls and canonical domain. For a new site, Base44 is the preferred worked example when it fits the owner's needs and budget. A static site on the current host is sufficient when only public information is needed.
+Every full AppFactory launch includes the four destinations below on **either Base44 or OpenAI Sites**. Carry forward a recorded choice. For a new site with no decision, ask once, “Where should I build the companion site, Base44 or OpenAI Sites?” Explain the available account, editing workflow, domain options and expected costs for each. Offer both on equal terms. Keep an existing site and its links intact unless the owner requests a move. Respect narrower tasks such as a beta-only build.
 
+### Plan the site from the tested app
 
-**Base44 path.** Start from the linked app's latest state. Identify whether the editor or a local checkout is the source of truth, checkpoint it, and inspect changes before publishing. Use `command -v base44` to discover a local CLI. Use the CLI's installed help to identify supported linking, development and deployment commands. When the CLI is unavailable, use the connected project's remote tools or editor. Verify the workspace and app ID before a write. Treat preview and production as separate destinations. [Base44 documentation](https://docs.base44.com/)
+Use one short story. Show the problem, let visitors see the interaction and finish with the result they will get. Use the app's actual artwork, color, type, terminology and realistic sample throughout. Give each product its own composition. Borrow the standard of finish from references and leave their identities, text, screenshots and features behind.
 
-| Surface | Deliverable and acceptance check |
+A utility might show a stack turning into an organized export. A live tool might replay one action on two synchronized screens. A learning app might offer one short, resettable exercise. Pick a demonstration that fits the app. Clearly label a simulation. Provide a still and text alternative for reduced motion. Keep a prominent next action and a short path to help. Skip features that add noise or imply capabilities the app lacks.
+
+| Destination | Build and verify |
 | --- | --- |
-| Landing | Use a hero that shows the app doing its main job, a one-sentence promise and one useful next action. Before public release, point the action to the guide or an authorized beta. Publish a store link once it resolves in an intended storefront. |
-| How It Works | Give the homepage button a real destination or working section anchor. Show the user's first successful task, where to find important controls, and how to tell it worked. Check the button from a fresh homepage load and open the guide directly. |
-| Support | Use a short structured form when requested. Collect the issue and a reply address, with app version or device when helpful. Route delivery on the server to the configured recipient. If platform case history is needed, restrict records to support staff. Test validation, abuse controls, failure feedback and an authorized test delivery. A success message alone does not prove receipt. |
-| Privacy | Describe the shipped app, companion site and their providers. Inventory local data, optional uploads or profiles, website analytics, support submissions, access, deletion and retention. Check actual platform settings. Record unresolved provider questions and their owner. Use only substantiated claims in the policy and corresponding App Privacy answers. |
-| Brand and sharing | Prepare an app icon from the app's own identity. Make a favicon legible at tab size and an Open Graph card legible in a message preview. Test the public page's initial HTML for title, description and absolute image URL. Fetch the image anonymously. Use generic preview art on private links to avoid disclosing user content. |
+| **Home** | Put the outcome, product in use and main action near the top. Show a concise sequence of real benefits. Link directly to the illustrated guide. Before release use the guide or approved beta. After release verify and link the correct App Store product. |
+| **How-to** | Use a dedicated page or a directly addressable guide section. Link it from Home and Support. Give each numbered step a real test screenshot or clean demo frame, the exact action and the expected change. Include prerequisites, finish, one common mistake and recovery. A teaser or video alone leaves the guide incomplete. |
+| **Support** | Give it a stable public URL. Include getting started, task-specific troubleshooting, device and version guidance, a guide link and a working contact method. Explain what details help and what to keep private. Test the contact link or authorized delivery. |
+| **Privacy** | Give it a separate public URL, effective date, responsible party and contact. Explain the app, site, support channel and providers separately. Cover collection, on-device content, optional transfers, purpose, recipients, tracking, retention, deletion and user choices as applicable. Check the actual code, SDKs, host settings, logs and App Privacy answers. Resolve unknowns before making claims. |
 
-Configure the public origin separately from any provider API or relay origin. Use one public URL builder for Copy, the system share sheet, email and other outward-facing links. For a domain migration, preserve saved identifiers and verify an older invitation alongside a newly generated one when the design promises persistence.
+Keep navigation consistent. Make all four destinations reachable on a phone without hover. Include Home, How-to, Support and Privacy in the footer. A guide under Support must have its own working deep link. Use accessible headings, visible focus, keyboard navigation, useful alt text, large tap targets and readable contrast. Preserve line breaks and image proportions at phone, tablet and desktop widths.
 
-When a custom domain is in scope, use the DNS records the chosen host supplies for this app. Check apex and www where configured, canonical redirects, trusted TLS and deep routes such as support and privacy. Use a browser for links containing a fragment because the fragment stays on the client. Try a direct load and a refresh on every deep route. [Base44 custom domains](https://docs.base44.com/Setting-up-your-app/Setting-up-your-custom-domain)
+### Choose one production path
 
-```sh
-dig +short "$DOMAIN"
-curl -sSIL "https://$DOMAIN/"
-curl -fsSL "https://$DOMAIN/privacy" -o "$PRIVACY_HTML"
-```
+Prepare the route map, copy, public image exports, metadata and acceptance checks while the platform decision is open. Build once on the chosen platform. Keep the same completion criteria if a host changes.
 
-Inspect the final URL and rendered content. A fallback homepage can return HTTP 200 for a broken route. For apps with a live or shared feature, exercise a disposable session from the native app to an independent browser on the deployed site. Open the exact copied invitation, test the access rule, change something on the sender, and observe the result on the receiver. Cover background/foreground, reconnect, late join and stop if the feature promises those behaviors. Use a physical network transition when claiming cellular coverage. Keep invitation secrets out of logs and screenshots.
+#### Base44
 
+1. Open the authorized workspace through its connector, editor or CLI. Match the app ID and published URL. Identify the latest editable source, checkpoint it and record the previous published revision. For a new site, create the designated project only within the agreed account and budget.
+2. Build the four destinations with shared navigation and reusable guide steps. Upload approved derivatives as stable assets, bind each one to its step and check the rendered result. Confirm public read access to help and images while protecting private records. Test the actual page paths produced by the router.
+3. Check preview, publish the reviewed changes when authorized and record the production URL. Verify production separately. For CLI use, discover supported operations through installed help. Check the project's current [Base44 domain settings](https://docs.base44.com/Setting-up-your-app/Setting-up-your-custom-domain) before changing DNS.
+
+#### OpenAI Sites
+
+1. Use the owner's Sites workspace. Identify the existing Site ID, source, deployed version and audience, or create a new Site for the selected project. Record its previous version and preserve private access during preparation.
+2. Use a static build for informational pages when sufficient. Package the pages, guide assets and metadata together. Confirm the publish directory contains the files referenced by direct links. Use a supported server feature for private form delivery or provide a verified contact link. Keep secrets out of client files.
+3. Preview the actual build. Save and deploy the tested revision with the authorized visibility. Check deployment status and the returned URL. A working owner preview can still require login. Confirm anonymous access to all four destinations and images before using the URLs in a listing. Keep an existing audience unchanged unless authorized to change it.
+
+If the chosen integration is unavailable, finish the portable source, asset map and exact deployment handoff. Record the missing access. Do not silently switch providers, publish a duplicate or use a private preview as a public URL.
+
+### Verify the published experience
+
+- For a form, request only the issue and reply address plus useful optional diagnostics. Deliver server-side to the designated recipient. Restrict case access to staff. Test validation, abuse protection, failure and authorized receipt. A success message alone cannot establish delivery.
+- Use a legible favicon, title, description and absolute social image URL in the initial HTML. Inspect a real share preview and fetch the image anonymously. Use generic previews on private routes.
+- In a fresh signed-out browser, follow every link, refresh every direct route and open every anchor from a cold start. Check headings and images for the intended page. A missing page can return HTTP 200 with Home. Test keyboard, narrow mobile, desktop and any replay or demo controls.
+- Use a custom domain only when requested. Follow host-provided records, preserve unrelated DNS and email, check TLS, canonical redirects and old links. Keep the public origin separate from the API origin. Use one outward link builder for copy, share and email.
+- For a shared feature, open a disposable app invitation in an independent browser. Check access, updates, late join, reconnect and stop as applicable. Test earlier persistent links on updates. Keep tokens out of captures and logs.
+- Record the platform, revision, audience, four public URLs, tested devices, contact result, date and remaining issues. Repeat in production after changes. Compare the public links with the app and App Store Connect.
 
 ### Produce one illustrated walkthrough for web, app and store
 
 **Storyboard the task before taking screenshots.** Pick a plausible sample that reads at phone size. Capture the starting workspace, the interaction that is hard to discover, and the finished result. For a menu, show it expanded. For a shared feature, include the recipient's actual screen. Use the same example and feature names across devices so readers can see what changes with the layout.
 
 1. Seed a dedicated simulator test container with synthetic, licensed material. Make the locale, orientation, appearance, keyboard state and sample selection repeatable. Use a physical capture where a simulator cannot represent the feature.
-2. Drive the actual app using XCUITest or manual steps. Wait for the target control or content to appear before capturing. Use stable accessibility identifiers for automated steps. Capture raw PNGs before adding labels. Record build, screen state, model, display, language, orientation and pixel dimensions with each set.
+2. Drive the actual app using XCUITest or manual steps. Wait for the target control or content to appear before capturing. Use stable accessibility identifiers for automated steps. Capture raw PNGs during the passing test and mark timecodes in the physical demo for the same steps. When extracting a frame, choose a sharp, settled state. Match the release build, remove private information and check every export visually. If a step lacks evidence, repeat it on the device. Keep the guide in draft until every step has a verified image. Never generate a substitute UI. Record build, screen state, model, display, language, orientation and pixel dimensions with each set.
 3. If the simulator has multiple displays, use the active display selected in Simulator or Device Hub. Check the installed tool's display options with `xcrun simctl io help`. Visually compare both views. A screenshot API may return a different display from the one currently under test.
 4. Make guide derivatives from the originals. Use a detail crop where a control is too small, restrained numbered callouts beside the relevant control, and matching captions that say what to tap and what happens. Keep marks clear of labels. Inspect the result at actual mobile reading size. Preserve the full frame for orientation and supply meaningful alt text.
 5. Publish the guide on the site and put an easy-to-find guide in the app. Bundle concise help and optimized images when offline use matters. Reuse one capture inventory to map each device selector and article to its image. Click **every selector** and compare the displayed image with the actual device state. Check back navigation, offline help and the homepage CTA.
@@ -206,8 +283,252 @@ sips -g pixelWidth -g pixelHeight -g hasAlpha "$RAW_PNG"
 xcrun xcresulttool export attachments --help
 ```
 
-A useful capture inventory row looks like `build | locale | device/display | screen state | raw file | guide caption | web/app/store use`. When a feature changes, replace the affected rows and verify every place that consumes them.
+Use the capture worksheet for build, locale, hardware, test or demo source, action, visible result, exact image, caption, alt text and placement. When a feature changes, replace the affected rows and verify every place that consumes them.
 
+## Record the App Review demo before submission
+
+**AppFactory preparation standard for public App Review · iPhone and iPad**
+
+Use this playbook for every new app and update. Prepare the video and written answers while the release build is processing. Attach them to the app version **before selecting Add for Review**. AppFactory includes this proactively. Apple’s specific instructions and current submission controls govern what it accepts. If physical capture is blocked, prepare the script and notes, document the gap and continue independent work. Apple can still ask for more information.
+
+Work through the steps yourself. Ask the owner only for missing access, an unlock, a physical action, or a decision you cannot resolve from the project. Follow the owner's current authorization for device installation, microphone use, uploading, submission and release. If asked only to prepare materials, stop at the requested staging point.
+
+**Deliver three things**
+
+- A short, verified video named `AppName-1.2-34-iPhone-Model.mp4`, using the actual app, version, build and device.
+- Completed private **App Review Information → Notes** using the seven answers below, plus any required demo access.
+- A release record identifying the exact build, recording, test result, attachment and observed Apple status. Keep credentials and private links out of this record.
+
+### 1. Choose what Apple needs to see
+
+Read the existing review correspondence, the app's description, and the release changes. Match any explicit request for a particular device, OS, recording format, sequence or delivery method. For a first submission, pick the task a customer bought the app to do. For an update, include the changed behavior in the same task.
+
+| Situation | What to record |
+| --- | --- |
+| Ordinary iPhone or iPad app | The shipping experience on physical hardware. Show launch, real input, the key action and a result the reviewer can verify. |
+| Required external hardware | Film the physical Apple device and accessory together with another camera. Show pairing, interaction and the resulting hardware response. A screen recording alone is insufficient for this case. |
+| Browser viewer, second device or live service | Show both endpoints. Make one distinctive change on the sender, show it arriving, then show what happens when the session ends. |
+| Login or different roles | Demonstrate access with dedicated test accounts. Show registration, login, role changes and account deletion where applicable. Use a disposable account for deletion and keep the review login working. |
+| Shared user content | Show who can see or post content, and applicable moderation, reporting and blocking controls. Describe actual limitations accurately. |
+| Paid features | Show how to reach the purchase screen, unlock the feature and restore purchases where applicable. Use test purchases. For an upfront price, explain what the download includes. |
+| Camera, microphone, location, AI or special permissions | Show the relevant consent and what the feature produces. Explain what stays on the device, what leaves it, and which services receive it. |
+
+Apple's [complete review instructions](https://developer.apple.com/help/app-review/before-submitting-for-review/complete-review/) explain special access and hardware requirements. Read [Guideline 2.1](https://developer.apple.com/app-store/review/guidelines/#app-completeness) and any questions specific to the app.
+
+### 2. Verify the build and set up a clean take
+
+1. Match the app name, team, bundle ID, version and build to the intended App Store Connect record. Prefer the exact processed build installed through TestFlight. For a locally signed Release build, verify the same release source, configuration, features and version/build. Record how it was installed. Use TestFlight when distribution entitlements or store behavior matter.
+2. Use a physical device on a supported OS. Follow any public-OS requirement Apple specifies. Record model, OS version and beta status accurately. A simulator is useful for rehearsal.
+3. Create sample content that makes the result obvious. Use fictional people, sample files and a dedicated test workspace. Protect existing notebooks and customer data. Avoid resetting the owner's phone, permissions, app container or saved links.
+4. Keep the device awake, choose a stable orientation and silence notifications with the owner's permission. Use a clean Home Screen page. Hide personal widgets, email, other apps, real QR codes, invitation tokens, passwords and one-time codes. Keep a second viewer signed out unless the product requires login.
+5. Rehearse once. Verify the service, sample inputs, reviewer account and any required accessory. If a first-use prompt matters, use a fresh test device or supported test setup. If permission was already granted, describe the first-use step in Notes.
+
+On a Mac, use the full Xcode installation. Adjust the path if necessary. Use the connected device's own identifier locally.
+
+```bash
+export DEVELOPER_DIR="/Applications/Xcode.app/Contents/Developer"
+xcrun devicectl list devices
+DEVICE="REPLACE_WITH_PHYSICAL_DEVICE_ID"
+BUNDLE="com.example.product"
+xcrun devicectl device info lockState --device "$DEVICE"
+xcrun devicectl device info apps --device "$DEVICE" --bundle-id "$BUNDLE"
+```
+
+If an archive is available, compare its identity with the device and Apple record.
+
+```bash
+ARCHIVE="/absolute/path/to/Product.xcarchive"
+plutil -extract ApplicationProperties json -o - "$ARCHIVE/Info.plist"
+```
+
+### 3. Write a five-shot script
+
+Aim for roughly 60–120 seconds as a working target. Use enough time to cover the task and any explicit reviewer requests. Pause briefly on important controls and hold the result for several seconds.
+
+| Shot | What the reviewer should see |
+| --- | --- |
+| Launch | Start on the Home Screen or App Library. Tap the real app icon and let the opening screen settle. |
+| Setup | Show the minimum required configuration, sample input, permissions and access. |
+| Core task | Complete one ordinary workflow with visible gestures and clear state changes. |
+| Proof | Show the actual output, receiver, saved entry, exported file or hardware response. Include the new feature in updates. |
+| Finish | Stop sharing, disconnect, save or reopen the result. Leave the final state visible. |
+
+**Example for a live drawing app.** Draw a red triangle, zoom out, add a line outside the original area and start sharing. Open the invitation privately in a browser. Record one sentence, pause, say a distinctive phrase, resume and record a second sentence. Stop audio, add a highlight while the viewer is still connected, then end sharing. Verify that the viewer returns to standby. Open the handout and check that both sentences and the final highlight appear while the paused phrase is absent. Use only sample speech. A silent review video can show the recording controls and transcript while keeping room audio private.
+
+Mark the timestamps that match the guide steps. Export only clean, approved frames for public use. Keep the full review movie, reviewer notes and raw test bundle private.
+
+### 4. Capture the walkthrough
+
+Choose the simplest method that proves the workflow. For required hardware, use the external camera method in section 1.
+
+#### A. Built-in recording on a physical device
+
+1. Open Control Center, add **Screen Recording** if needed, then press and hold its control to check the microphone setting. Leave narration off unless it helps review. When the app records audio, rehearse to check for microphone conflicts.
+2. Start recording, wait through the countdown, dismiss Control Center, then launch the app from the clean Home Screen.
+3. Follow the script and stop recording. Open the result in Photos. Transfer the original to the Mac using AirDrop or a wired import. If the owner must operate the device, give them the exact five actions first and take over editing as soon as the recording is available.
+
+[Apple’s iPhone and iPad recording instructions](https://support.apple.com/en-us/102653)
+
+#### B. Wired QuickTime capture on a Mac
+
+1. Connect and unlock the iPhone or iPad. Have the owner handle Trust and passcode prompts on the device.
+2. In QuickTime Player choose **File → New Movie Recording**. Open the options beside Record and select the connected iPhone or iPad as the camera. Confirm the preview shows the device screen. Check the selected audio source before recording.
+3. Record the script, stop, save the original movie, then export the review copy. If the app needs the microphone, verify that the app captured its own audio.
+
+[Apple’s QuickTime capture instructions](https://support.apple.com/en-gb/guide/quicktime-player/qtp356b55534/mac)
+
+#### C. Repeatable Xcode UI test on a physical device
+
+Use this route when the agent can operate the Mac and the project has a working UI test target. Xcode may install a locally signed copy and a test runner. Use a dedicated test device or confirm that replacing the installed copy is authorized. To film the exact installed TestFlight binary, use method A or B.
+
+1. Build a short XCUITest in a temporary project copy or the existing UI test target. Use the app's actual controls. Launch normally, assert the sample workspace is selected, wait for the expected UI after each action and verify the result. Avoid test-only shortcuts that change the customer experience. Keep live sessions and recording cleanup in a teardown path.
+2. In the scheme or test plan, enable **Screen Recording** for UI tests and retain system attachments **Always**. The default can discard the movie after a successful run. If using command-line tools, the example below changes only a generated test configuration, preserving the project's scheme.
+3. Use a new output directory for every take. Replace the project, shared scheme and test identifier. Substitute `-workspace Product.xcworkspace` for `-project` when appropriate. Run from the project root in the same shell as the device check.
+
+**Starter for the UI test target.** Replace the example labels, actions and assertions with the actual app's workflow. Use accessibility identifiers from the source or inspect the UI hierarchy. Avoid matching the first item in a list of real user records. If the project has no UI test target, use QuickTime or create a temporary UI testing target in the project copy.
+
+```swift
+import XCTest
+
+final class ReviewDemo: XCTestCase {
+    func testRecordLesson() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launch()
+        let create = app.buttons["New sample"]
+        XCTAssertTrue(create.waitForExistence(timeout: 10))
+        create.tap()
+        let title = app.textFields["Title"]
+        XCTAssertTrue(title.waitForExistence(timeout: 5))
+        title.tap()
+        title.typeText("Workshop example")
+        app.buttons["Save"].tap()
+        let result = app.staticTexts["Workshop example"]
+        XCTAssertTrue(result.waitForExistence(timeout: 10))
+        Thread.sleep(forTimeInterval: 3)  // Hold the verified result for the reviewer.
+    }
+}
+```
+
+**Build the test bundle.** Keep the class and method in `TEST_ID` aligned with the Swift test you created.
+
+```bash
+PROJECT="Product.xcodeproj"
+SCHEME="Product"
+TEST_ID="ProductUITests/ReviewDemo/testRecordLesson"
+TAKE="$(mktemp -d "${TMPDIR:-/tmp}/app-review.XXXXXX")"
+echo "$TAKE"
+xcrun xcodebuild -project "$PROJECT" -scheme "$SCHEME" \
+  -configuration Release -destination "id=$DEVICE" \
+  -derivedDataPath "$TAKE/dd" build-for-testing
+```
+
+Continue only after the build succeeds. The following Python 3 snippet locates the generated configuration, retains recordings for successful tests and writes a sibling copy so relative product paths still resolve.
+
+```bash
+python3 - "$TAKE" <<'PY'
+from pathlib import Path
+import plistlib, sys
+
+root = Path(sys.argv[1])
+products = root / "dd/Build/Products"
+runs = list(products.glob("*.xctestrun"))
+if len(runs) != 1:
+    raise SystemExit(f"Expected one fresh test configuration, found {runs}")
+config = plistlib.loads(runs[0].read_bytes())
+if "TestConfigurations" in config:
+    targets = [t for c in config["TestConfigurations"] for t in c["TestTargets"]]
+else:
+    targets = [v for k, v in config.items() if not k.startswith("__") and isinstance(v, dict)]
+ui_tests = [t for t in targets if t.get("IsUITestBundle") or "UITargetAppPath" in t]
+if not ui_tests:
+    raise SystemExit("Check the scheme and UI test target in Xcode.")
+for target in ui_tests:
+    target["PreferredScreenCaptureFormat"] = "screenRecording"
+    target["SystemAttachmentLifetime"] = "keepAlways"
+(products / "ReviewCapture.xctestrun").write_bytes(plistlib.dumps(config))
+PY
+```
+
+Run just the demonstration test. Unlock the phone if prompted. Have the owner enter any XCTest authorization passcode directly on the device.
+
+```bash
+xcrun xcodebuild -xctestrun "$TAKE/dd/Build/Products/ReviewCapture.xctestrun" \
+  -destination "id=$DEVICE" -parallel-testing-enabled NO \
+  -only-testing:"$TEST_ID" -resultBundlePath "$TAKE/Demo.xcresult" \
+  test-without-building
+xcrun xcresulttool export attachments --path "$TAKE/Demo.xcresult" \
+  --output-path "$TAKE/attachments"
+find "$TAKE/attachments" -type f \( -iname '*.mp4' -o -iname '*.mov' \) -print
+```
+
+Check the test result, exported manifest and movie. XCTest may capture only the app window. If Apple asks to see launch and the recording omits it, use the wired or built-in method. If automation times out, check the unlocked device for a passcode prompt, Developer Mode, pairing and the selected Xcode. If a successful test yields no movie, inspect the capture and attachment settings, then rerun with a fresh take directory.
+
+#### Two-screen demonstration
+
+Start the receiver capture before the first shared action. Capture only the browser content or the receiver window. Use a temporary invitation and exclude the address bar, pasteboard contents and access codes. If automating, start the receiver from a test cue and save timestamps for both recordings. Synchronize on a visible change, such as a distinctive stroke. Show both screens side by side during the interaction, label them **Presenter** and **Viewer**, and return to the app full size for the final result. Check that the two views show the same session and the actual response delay.
+
+### 5. Export and inspect the file
+
+Preserve the original privately. Trim setup chatter, dead time and unrelated screens. Keep required steps, disclosures, permission decisions and real results visible. Use a lowercase `.mp4` extension, H.264 video, compatible pixel format and AAC when audio is needed. These are practical export defaults. Check the current upload control for any restrictions.
+
+With FFmpeg installed, the following command creates a silent review copy from a clean take. Change the example names. To keep approved, necessary audio, replace `-an` with `-map '0:a:0?' -c:a aac -b:a 128k`. If the source has private audio, use the silent version.
+
+```bash
+SOURCE="/absolute/path/to/clean-take.mov"
+OUTPUT="Product-1.2-34-iPhone-Model.mp4"
+ffmpeg -n -i "$SOURCE" -map 0:v:0 -an \
+  -vf "scale='min(1920,iw)':'min(1920,ih)':force_original_aspect_ratio=decrease:force_divisible_by=2,setsar=1,fps=30" \
+  -c:v libx264 -preset fast -crf 19 -pix_fmt yuv420p -movflags +faststart "$OUTPUT"
+ffprobe -v error -show_entries stream=codec_name,width,height,duration:format=size "$OUTPUT"
+ffmpeg -v error -xerror -i "$OUTPUT" -f null -
+```
+
+- Play the **entire exported file**. Check orientation, legibility, timing, audio, personal information and the final result. If important text is too small, show the relevant screen full size. If the file is too large, shorten idle sections or reduce the dimensions and verify again.
+- Confirm the filename, the demonstrated UI and the Notes match the selected build. If the build changes, rerun the affected workflow and refresh the video and notes. Never relabel footage from an older build.
+- Keep only the verified review copy and a concise record in the project's release folder. Store raw recordings and test bundles privately because they can contain screenshots and logs.
+
+### 6. Complete the private review notes
+
+Adapt the following text. Replace every placeholder, remove drafting instructions and keep the result within Apple's displayed character limit. If a reviewer sent numbered questions, follow their order and answer every item. Do not invent capabilities, service policies, prices, rights or regional availability.
+
+```text
+1. Demonstration
+Attached is [filename], [duration], recorded on a physical [model, OS] running [app, version, build]. It shows [start → task → visible outcome]. [Useful timestamps for the main feature and result.]
+
+2. Purpose and audience
+[Who uses it, what problem it solves and one concrete example.]
+
+3. Setup and access
+[Exact taps from launch to the first result. Include sample inputs, permissions, hardware and any second-device steps. Explain how to reset or stop the demo.] [State whether sign-in is required and where the demo account is provided.] [Explain relevant account and user-content controls.]
+
+4. Services and data
+[Name third-party services and what they receive. Explain local processing, storage, optional transfers and deletion where relevant.]
+
+5. Regions
+[Explain differences by storefront, language or region, or confirm consistent behavior if verified.]
+
+6. Industry and rights
+[Describe regulated activity, third-party content and applicable permissions. Identify supporting documents where relevant.]
+
+7. Purchases
+[Explain what is free, what the upfront purchase includes, any subscriptions or in-app purchases, and how to reach paid features and restore eligible purchases.]
+```
+
+Use Apple's dedicated sign-in fields for a working, non-expiring demo account when required. Verify access from a clean session and keep the backend available during review. Keep owner credentials out of demo materials. If a feature needs a special environment, give reproducible instructions and provide any required resources. [Apple’s review information fields](https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/)
+
+### 7. Attach before submitting
+
+1. In **App Store Connect → Apps → [app] → Distribution**, open the intended platform and version. Verify the selected processed build. Check the review contact information.
+2. In **App Review Information**, paste the seven answers into **Notes** and upload the MP4 under **Attachment**. These are private reviewer materials. The public **App Previews and Screenshots** area serves a different audience. [Apple’s review details reference](https://developer.apple.com/documentation/appstoreconnectapi/app-store-review-details)
+3. Wait for the filename to replace any upload or processing message. Save where available. Reload and verify the attachment, notes, selected build and release setting. If another document is already attached, preserve it and confirm how to supply both. If Apple allows a video link, use an owner-approved URL accessible without sign-in, test it signed out and keep it active through review.
+4. If a draft already has the wrong build, remove the item from the **unsubmitted draft** if necessary, reopen that same version, detach the old selection, select the correct processed build and replace stale evidence. If review is already underway, check its status and the owner's instructions before withdrawing anything.
+5. When authorized, choose **Add for Review**, inspect the draft's version and build, then **Submit for Review**. Verify Apple's confirmation and **Waiting for Review** or a later review state. **Ready for Review** means submission is still pending. Preserve the agreed release setting. [Apple’s submission steps](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/)
+6. If Apple has already requested information, update the version's saved Notes and attachment and answer the review thread as requested. Include the recording there too when requested. Verify the reply and resubmission separately.
+
+### Final handoff
+
+Report the app, version/build, device/OS, video path, tests passed, remaining limitations, saved attachment name, direct App Store Connect link and observed status. State whether release is manual or automatic. If access blocked a step, give the owner the verified MP4, paste-ready Notes and the exact remaining action.
 
 ## TestFlight and App Store distribution
 
@@ -235,6 +556,10 @@ Use a fresh archive path. Upload via Xcode Organizer → Distribute App → App 
 Keep working through processing toward the requested milestone. If processing stalls or a network request times out, check Apple's build uploads, processing messages and the existing group or submission before retrying. Report a rejection or missing owner decision precisely. Never infer a successful upload, review submission or release from a local archive. [External TestFlight testing](https://developer.apple.com/help/app-store-connect/test-a-beta-version/invite-external-testers/) · [Public App Review submission](https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-an-app/)
 
 
+### Before Add for Review
+
+For every new app and update, run the physical-device review demo playbook. Verify the selected version and build, final video, seven private answers, saved attachment and release setting. Reopen the record after saving. Check Home, illustrated How-to, Support and Privacy signed out. Resolve gaps or document any explicit owner decision to proceed without optional evidence. Follow Apple’s actual requirements.
+
 ### Listing and handoff
 
 Fit the name, subtitle, description, keywords, category and screenshots to the actual audience. Check the live marketing, support and privacy URLs from a signed-out browser. Review age rating, third-party content rights, encryption answers, privacy disclosures, pricing and territories for this app. Validate any relevant agreements, tax and banking status with the account holder. Leave unresolved declarations open until someone with the necessary evidence can answer them. [Apple App Privacy details](https://developer.apple.com/app-store/app-privacy-details/)
@@ -243,6 +568,14 @@ Write reviewer notes as a short hands-on exercise with sample content, working d
 
 Keep a small release record in the project's existing documentation. Date each external status. Use a row per device or destination when builds differ.
 
+#### First submissions and information requests
+
+For a first public submission, prepare reviewer notes covering purpose and audience, a short hands-on exercise, demo access or sample files, external services, regional differences, applicable rights or regulated activities, and the purchase model. For a second screen, accessory or live service, include both ends in the physical-device demo.
+
+If Apple requests a recording, follow the message’s build, hardware, OS and delivery requirements. Verify the installed build and OS. Start at the Home Screen, launch the app and show the ordinary user flow with sample data. Include applicable account creation, sign-in and deletion, user-generated content and its actual safety controls, and access to paid features. Show the receiver or accessory when it is part of the result. Watch the finished recording and check reviewer access. Describe any missing control accurately.
+
+On rejection, read every reviewer message and distinguish a specific defect from an information request. Answer every numbered item and include the evidence wherever Apple requests it, which can mean both the private review reply and saved Review Notes. Reuse the submitted build if the issue can be addressed with information alone. Track the attachment, reply, resubmission and resulting status separately.
+
 | Destination | What the next agent needs |
 | --- | --- |
 | Source and devices | Source revision or dated snapshot, scheme, version/build, archive location, device/OS, checks passed and checks still open. |
@@ -250,34 +583,43 @@ Keep a small release record in the project's existing documentation. Date each e
 | Apple | Team and bundle identifier, app record, latest uploaded build, selected public build, group and review states, invitation status and release choice. |
 | Next action | The next concrete step, owner, dependency and evidence needed to finish. Keep private credentials, real customer data and live access links out of the handoff. |
 
-
 ## Maintain a published product
 
 Start from the version actually available in the affected storefront or beta group. With authorized access, examine crash reports, tester feedback, support cases and compatibility issues. Use the minimum information needed to reproduce the issue. Record its impact, affected version/device/OS, and steps using synthetic data.
 
 For an update, preserve identifiers and storage formats or supply a tested migration. Install the candidate over the previous released build with representative saved records. Exercise the fix, the primary task, and any dependency on a previous link, entitlement or document. If a hosted service also changes, check the old client against the new service through the expected upgrade window.
 
+Compare the release record with the website and listing. Repeat the physical demo on the candidate, update the capture inventory, and check the illustrated guide, support answers and public disclosures against the change. Keep help for the live build available during review.
+
 Choose a release version/build, update user-facing release notes, and recapture the specific screens or instructions that changed. Check the correct artifact and rollout setting in App Store Connect. After the authorized release, verify an actual installation or storefront and check the affected workflow. If a release goes wrong, inspect Apple's active rollout options and prepare a corrective build. For a server regression, evaluate an authorized server rollback and client compatibility separately.
 
 Track operational dependencies with their owner, renewal date, cost basis, and the place to check them. Include the developer membership, domain, hosting, SDKs, support queue and expiring credentials where applicable. Record credential references only. Use existing diagnostics where sufficient. Schedule monitoring or purchases only if requested. At each handoff, identify the next concrete action and what evidence would close it.
 
-
 ## Release record
 
-Date each observation. Extend the project's existing release notes when possible.
+Keep one dated record per candidate. Reconcile it with the installed app, hosting project and Apple before resuming. Use verified, blocked, pending, failed or out of scope. For each open item state the next action and who can take it.
 
-| Destination | Version/build or revision | Observed state and evidence | Next step |
+| Check | Version, build, URL or destination | Observed state, date and evidence | Next action |
 | --- | --- | --- | --- |
-| Source / archive | | | |
-| Simulator / physical device (one row per model and OS) | | | |
-| Website / illustrated guide / support / privacy | | | |
-| Internal or external TestFlight group | | | |
-| Public App Review / storefront | | | |
+| Product decision, scope, authority and budget | | | |
+| Source revision, scheme, team, bundle ID and archive | | | |
+| Simulator, accessibility, failure and upgrade tests | | | |
+| Physical model, OS, install, launch and completed task | | | |
+| Capture worksheet and approved public exports | | | |
+| Host, project ID, revision, audience, preview and rollback | | | |
+| Home and main action | | | |
+| Illustrated How-to and mobile image checks | | | |
+| Support and contact test | | | |
+| Privacy, providers and disclosure review | | | |
+| Store metadata, locales, screenshots, price and territories | | | |
+| Internal and external TestFlight, invitations and installs | | | |
+| Processed and selected build, release mode | | | |
+| Private physical demo, seven answers and saved attachment | | | |
+| App Review submission, messages and decision | | | |
+| Public storefront, verified download links and smoke test | | | |
+| Support owner, renewals, costs and next check | | | |
 
-### Operational handoff
-
-Record outstanding decisions, the owner and the exact success condition. For a launched product, include relevant dependency renewals, cost basis, support owner and authorized diagnostic sources. Link to an access-controlled credential store by reference only. Record scope and audience before posting a public link or sending invitations.
-
+Keep private evidence in the owner's protected storage. Reference credentials only by their approved store entry. Exclude customer data, private links and access tokens. Record a verified result separately for each device, group or storefront that differs.
 
 ## License
 
