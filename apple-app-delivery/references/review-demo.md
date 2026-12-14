@@ -1,6 +1,6 @@
 # Record the App Review demo before submission
 
-**AppFactory preparation standard for public App Review · iPhone and iPad**
+**AppFactory preparation standard for public App Review · iPhone, iPad and Apple Watch**
 
 Use this playbook for every new app and update. Prepare the video and written answers while the release build is processing. Attach them to the app version **before selecting Add for Review**. AppFactory includes this proactively. Apple’s specific instructions and current submission controls govern what it accepts. If physical capture is blocked, prepare the script and notes, document the gap and continue independent work. Apple can still ask for more information.
 
@@ -18,6 +18,7 @@ Read the existing review correspondence, the app's description, and the release 
 
 | Situation | What to record |
 | --- | --- |
+| Watch or paired experience | Show the actual watch, readable at review size. Demonstrate independent operation or both ends of a paired action, including the visible result. Use a permitted external camera if direct recording is unavailable. Keep faces and unrelated notifications out of frame. |
 | Ordinary iPhone or iPad app | The shipping experience on physical hardware. Show launch, real input, the key action and a result the reviewer can verify. |
 | Required external hardware | Film the physical Apple device and accessory together with another camera. Show pairing, interaction and the resulting hardware response. A screen recording alone is insufficient for this case. |
 | Browser viewer, second device or live service | Show both endpoints. Make one distinctive change on the sender, show it arriving, then show what happens when the session ends. |

@@ -7,9 +7,9 @@ Read the new project's brief, repository instructions, build scripts and latest 
 | Native project and toolchain | Locate the workspace or project, shared scheme, app target, dependency manager, full Xcode installation, installed SDKs and simulator runtimes. | Use the project's normal build entry point. On a machine without Xcode, use an authorized Mac or macOS CI runner for native work. The web and documentation work can proceed elsewhere. |
 | Signing and Apple access | Inspect Release settings for all embedded targets. Verify the intended team in Xcode and the account's access to the app in App Store Connect separately. Check whether an eligible archive or processed build already exists. | Select the correct app, reuse an eligible build, or choose a new build number. Similar display names are common across teams. Match bundle ID, team and version. |
 | Test equipment | Inventory physical devices and simulators separately. Record device family, OS, orientation and, where applicable, active display. Ask which physical device the owner intends to update if ambiguous. | Decide which flows need real hardware and which can be automated. |
-| Website and domain (when relevant) | Look for the existing host and project configuration. Offer Base44 and OpenAI Sites for a new site. Identify the selected workspace, project or Site ID, preview, production revision, visibility, canonical URL and DNS owner. | Update the intended site. Create one only when the project needs a new site. A working editor session alone establishes no DNS access. |
+| Website and domain (when relevant) | Look for the existing host and project configuration. Read the kickoff choice and check the selected host's capabilities. Identify the selected workspace, project or Site ID, preview, production revision, visibility, canonical URL and DNS owner. | Update the intended site. Create one only when the project needs a new site. A working editor session alone establishes no DNS access. |
 | Browser and media | Discover the project's browser tests, Playwright or an equivalent browser driver, XCUITest, simulator capture and an image inspector such as Preview or `sips`. | Choose a repeatable capture path and an independent signed-out browser for acceptance tests. |
-| Release decisions | Find the product name, supported device families, languages, support destination, business owner, beta audience, and public release preference. Obtain pricing, rights or territory decisions when the relevant milestone needs them. | Avoid importing another project's brand, contacts, disclosures, pricing or invitation list. |
+| Release decisions | Find the product name, supported device families, languages, support destination, business owner, beta audience, and public release preference. Obtain pricing, rights or territory decisions at kickoff for a full run. | Avoid importing another project's brand, contacts, disclosures, pricing or invitation list. |
 
 On a Mac, run these read-only checks from the repo. If a tool is absent, record the fallback. Prefer the project's installed versions and existing credentials.
 
@@ -26,6 +26,20 @@ xcrun devicectl list devices
 
 If the active developer directory points to Command Line Tools, locate the installed Xcode app and set `DEVELOPER_DIR` to its `Contents/Developer` for the command. Carry it into each fresh agent shell. If a sandbox blocks CoreSimulator, USB, Keychain or signing, retry through the environment's authorized host access for that operation. Distinguish a missing runtime from a denied host service before installing anything.
 
+
+## Make the device plan executable
+
+Create one row per selected target and distinct layout. Include deployment floor, actual model and OS, display or window, scheme, test path, install permission, observed result and capture IDs. Separate simulated, physical and untested. Check the installed SDK, destination list and device capabilities before choosing targets. Use only supported APIs and actual hardware evidence. Never invent a device family or promise support from a nickname.
+
+| Target | Acceptance checks |
+| --- | --- |
+| iPhone | Smallest supported layout and representative large phone, safe areas, text scaling, keyboard, interruption, rotation where supported and one-handed reach. |
+| Duo or multi-display hardware | Confirm which device the owner means. Map the actual available displays and supported postures. Test open, closed and intermediate modes where supported. Change state mid-task. Verify selection, focus, drafts, overlays, media and saved state survive. Label each capture by observed display. If unavailable, exercise adaptable widths and leave hardware behavior unverified. |
+| Native iPad | Verify a native interface, multitasking widths, resize during edits, keyboard and pointer, popovers, split navigation, orientation and restored selection. Check tablet assets independently. |
+| Apple Watch | Choose independent or companion behavior at kickoff. Use a watchOS scheme and installed watch destinations. Verify signing, entitlements, icons, privacy usage and deployment floor for each target. Test small and large watch layouts, dynamic text, Crown or gestures, suspension, relaunch, reachability and offline behavior. For a companion, test pairing, late delivery, duplicate updates, conflicts and recovery on both ends. For independent use, complete the task with the phone absent. Capture the watch UI separately. |
+| Widget or another requested target | Verify extension storage and signing, stale content, deep links and refresh after edits. For other platforms confirm the SDK, distribution path and device evidence before promising a build. |
+
+List destinations for each scheme with `xcodebuild -project "$PROJECT" -scheme "$SCHEME" -showdestinations` or the workspace equivalent. Match a compatible runtime and simulator to each row. The iOS commands below apply to iOS destinations. For Watch use the watch scheme and a compatible pair when required. Install the signed candidate on **each authorized physical device** using Xcode or the supported device tools. Confirm version and runtime behavior there. Avoid uninstalling to fix a signing failure on a personal device. Use a disposable container for clean-install tests. Retest the final candidate after changes and flag any gaps.
 
 ## Build and verify a real user journey
 

@@ -1,5 +1,13 @@
 # TestFlight and App Store distribution
 
+## Apply the kickoff decisions
+
+Check the seller, team, record, primary locale and territories before changing anything. For a paid app, confirm required agreements are active and verify the actual available price point, base storefront, currency, effective date and regional prices. Escalate a material mismatch. For in-app purchases or subscriptions match product IDs, durations, prices and availability to the tested paywall, restore path and submission. Check trial and renewal wording. Keep the download price, website, beta instructions and listing consistent.
+
+Use the private App Review contact section for first and last name, reachable phone including country code and email. Reopen it and verify completeness for the candidate. Record only status. Confirm separate beta contact details where required. Test the review account and sample data when login is needed. Keep credentials in the designated private fields. Resolve owner-only compliance questions with the responsible person. Verify the public Support and Privacy URLs from the chosen host before copying them to the listing.
+
+## Select the build
+
 Find the highest build already uploaded for the app version. If the correct eligible build is already processed, reuse it. For a changed binary, assign a fresh build number. An update installed on several development devices can still be newer than the build testers receive. Track both explicitly.
 
 Verify signing, entitlements, app icon, deployment target, supported device families, usage descriptions, applicable privacy manifests and bundled frameworks in the Release artifact. Check Apple's current SDK and upload requirements. Match the team, main bundle ID, version and build to the intended App Store Connect record. For a new record, use the agreed name, primary language, platform, registered bundle ID and a unique SKU. Preserve the existing record for updates. [Apple upload guidance](https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds/)
@@ -10,7 +18,7 @@ xcodebuild -project "$PROJECT" -scheme "$SCHEME" -configuration Release \
 plutil -extract ApplicationProperties json -o - "$ARCHIVE_PATH/Info.plist"
 ```
 
-Use a fresh archive path. Upload via Xcode Organizer → Distribute App → App Store Connect or existing authorized release automation. Use standard App Store Connect distribution when external testers or public release are intended. “TestFlight Internal Only” restricts that upload. For CLI exports, inspect the installed Xcode's `-exportArchive` help and export options, including automatic build-number changes. Confirm the build number Apple actually receives. Keep signing keys, account sessions and API credentials in their configured stores.
+The example above is for iOS. For a standalone Watch app use its distribution scheme and supported archive destination. Verify embedded apps and extensions in a companion archive. Use a fresh archive path. Upload via Xcode Organizer → Distribute App → App Store Connect or existing authorized release automation. Use standard App Store Connect distribution when external testers or public release are intended. “TestFlight Internal Only” restricts that upload. For CLI exports, inspect the installed Xcode's `-exportArchive` help and export options, including automatic build-number changes. Confirm the build number Apple actually receives. Keep signing keys, account sessions and API credentials in their configured stores.
 
 | Owner's milestone | Action | Completion evidence |
 | --- | --- | --- |

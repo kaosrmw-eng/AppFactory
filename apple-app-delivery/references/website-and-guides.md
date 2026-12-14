@@ -1,6 +1,6 @@
 # Companion website and illustrated guides
 
-Every full AppFactory launch includes the four destinations below on **either Base44 or OpenAI Sites**. Carry forward a recorded choice. For a new site with no decision, ask once, “Where should I build the companion site, Base44 or OpenAI Sites?” Explain the available account, editing workflow, domain options and expected costs for each. Offer both on equal terms. Keep an existing site and its links intact unless the owner requests a move. Respect narrower tasks such as a beta-only build.
+Every full launch includes four destinations on the host chosen in the launch interview. If still undecided, offer **Base44**, **OpenAI Sites**, an existing site or another verified provider. Give the owner the actual account, availability, editing workflow, domain options and likely costs. Keep a working site and URLs intact unless a move is requested. For a beta-only request, respect that narrower scope.
 
 ## Plan the site from the tested app
 
@@ -17,9 +17,9 @@ A utility might show a stack turning into an organized export. A live tool might
 
 Keep navigation consistent. Make all four destinations reachable on a phone without hover. Include Home, How-to, Support and Privacy in the footer. A guide under Support must have its own working deep link. Use accessible headings, visible focus, keyboard navigation, useful alt text, large tap targets and readable contrast. Preserve line breaks and image proportions at phone, tablet and desktop widths.
 
-## Choose one production path
+## Use the selected production path
 
-Prepare the route map, copy, public image exports, metadata and acceptance checks while the platform decision is open. Build once on the chosen platform. Keep the same completion criteria if a host changes.
+Prepare the route map, copy, public image exports, metadata and acceptance checks while the platform decision is open. Default to one site. If two are requested, designate a canonical site for store links, maintain one content inventory and verify each deployment separately. Keep the same completion criteria if a host changes.
 
 ### Base44
 
@@ -33,6 +33,14 @@ Prepare the route map, copy, public image exports, metadata and acceptance check
 2. Use a static build for informational pages when sufficient. Package the pages, guide assets and metadata together. Confirm the publish directory contains the files referenced by direct links. Use a supported server feature for private form delivery or provide a verified contact link. Keep secrets out of client files.
 3. Preview the actual build. Save and deploy the tested revision with the authorized visibility. Check deployment status and the returned URL. A working owner preview can still require login. Confirm anonymous access to all four destinations and images before using the URLs in a listing. Keep an existing audience unchanged unless authorized to change it.
 
+### Existing site or another provider
+
+Check the actual provider exposed in the current session, including any publishing integration offered with Claude Code or another agent. Identify the workspace and project, inspect editable source and history, save a rollback point and preserve unrelated pages. Verify that the provider can serve public HTTPS deep links, images and metadata without an account. Test private preview, then the authorized public deployment and rollback path. A transient preview is useful for feedback only. Do not name or select an equivalent by analogy.
+
+### Portable handoff
+
+If no provider is ready, assemble a tested static build with `index.html`, `guide/index.html`, `support/index.html`, `privacy/index.html` and local, licensed media in `assets/`. Preserve existing route contracts for updates. Serve the output over local HTTP, open every route directly and verify asset paths, titles, focus and narrow layouts. Include source, build command, output directory, route and asset inventory, pending contact or origin substitutions and deployment instructions. For a form without a backend use an approved working contact method or mark delivery pending. Keep private media outside the build. Recheck production before recording public URLs.
+
 If the chosen integration is unavailable, finish the portable source, asset map and exact deployment handoff. Record the missing access. Do not silently switch providers, publish a duplicate or use a private preview as a public URL.
 
 ## Verify the published experience
@@ -43,6 +51,17 @@ If the chosen integration is unavailable, finish the portable source, asset map 
 - Use a custom domain only when requested. Follow host-provided records, preserve unrelated DNS and email, check TLS, canonical redirects and old links. Keep the public origin separate from the API origin. Use one outward link builder for copy, share and email.
 - For a shared feature, open a disposable app invitation in an independent browser. Check access, updates, late join, reconnect and stop as applicable. Test earlier persistent links on updates. Keep tokens out of captures and logs.
 - Record the platform, revision, audience, four public URLs, tested devices, contact result, date and remaining issues. Repeat in production after changes. Compare the public links with the app and App Store Connect.
+
+## Choose a demonstration that proves the benefit
+
+| Product | Visitor experience | What to test |
+| --- | --- | --- |
+| Live collaboration | Replay a short synthetic edit beside its recipient view. Let the visitor switch tested devices and zoom a labeled toolbar. | Check recipient state, reconnect and stop. Separate replay from a live session. |
+| Scanner or converter | Show a realistic input, a questionable field corrected by the user and a small downloadable result. | Open the example export and compare headers, values and formatting with the app. |
+| Wallet or utility | Show retrieval from the actual phone, widget or companion watch, with a device-specific guide and practical FAQ. | Check offline limits, sync and legibility using harmless sample codes. |
+| Learning or training | Offer one playable decision with a consequence, explanation, retry and a way back to the guide. | Verify keyboard, touch, focus, reset, narrow screens and separation from real progress. |
+
+For each screenshot store the capture ID, intrinsic width and height, target center in pixels, number, label and any detail crop. Position a marker inside a wrapper that matches the rendered image using `left = 100 × x / width` and `top = 100 × y / height` in percent. Recalculate for crops. Avoid stretching or clipping the image. Keep the number outside the control with a short leader line when it obscures text. Pair it with a numbered text instruction. Check zoom, device switching, large text and a mobile viewport. Load and decode each published image and compare the visible screen with its inventory row. A successful request can return a placeholder.
 
 ## Produce one illustrated walkthrough for web, app and store
 
