@@ -1,4 +1,4 @@
-# AppFactory for iPhone and iPad
+# AppFactory for iPhone, iPad and Apple Watch
 
 Bring an idea, a half-built app, or an app ready for testers. AppFactory helps a coding agent choose the next useful step, build it, and show you what worked. You can start the conversation before you have a Mac, developer membership, website or product name.
 
@@ -25,11 +25,19 @@ The installable skill keeps the original identifier **apple-app-delivery** so ex
 
 ## What you get
 
-A short agent entry point routes to idea refinement, native development, early review checks, a companion site on Base44 or OpenAI Sites, illustrated help from actual tests and demo captures, physical review video and notes, TestFlight, App Store distribution and post-launch maintenance. Three reusable worksheets capture product decisions and release evidence. Source code, paid services and developer access come from the recipient's own project.
+A short agent entry point routes to idea refinement, native development, early review checks, a companion site on Base44, OpenAI Sites or another verified host, illustrated help from actual tests and demo captures, physical review video and notes, TestFlight, App Store distribution and post-launch maintenance. Three reusable worksheets capture product decisions and release evidence. Source code, paid services and developer access come from the recipient's own project.
 
 ## Full launch
 
-> Use AppFactory for the full run. Build and test the first useful task, offer Base44 and OpenAI Sites, prepare the illustrated how-to, support, privacy, launch kit and Apple review materials. Continue to the authorized milestone and record what you verified.
+> Use AppFactory for the full run. Check the environment and interview me once, including my preferred host. Build and test the first useful task, then prepare the illustrated how-to, support, privacy, launch kit and Apple review materials. Continue to the authorized milestone and record what you verified.
+
+## Optional offline brief
+
+Open [Start.html](assets/Start.html) from the extracted ZIP in a modern browser. It works without an account, server or network connection. Start with one sentence, skip anything you want help with and select **Save brief** to download a JSON file. Use **Resume a brief** to edit that file later. Closing the page without saving can lose your work.
+
+On **Handoff**, review and copy the brief, or attach your saved JSON with the skill or standalone document. Treat it as private project information. Do not enter credentials, personal phone numbers, private reviewer contacts or tester lists. Supply review contact details directly in App Store Connect or through an approved private channel. The form only records the chosen method. It never deploys or submits anything.
+
+The [launch interview](references/kickoff.md) also works entirely in chat. The agent checks your tools and actual hosting access, then asks only for missing decisions. For example, a Claude Code session can use an existing host, a connected provider or a portable site build when direct publication is unavailable.
 
 ## Optional local evidence check
 
@@ -41,6 +49,6 @@ python3 scripts/evidence.py init ~/AppFactory-private/candidate
 python3 scripts/evidence.py check ~/AppFactory-private/candidate
 ```
 
-Choose the recorded platform, fill the four HTTPS URLs, and copy a step for each instruction. Point each step to a distinct PNG or JPEG from a real test or demo. Fill its source reference, action, result and alt text. Supply the physical device, review movie and notes and mark each check true only after verifying it. The helper checks structure, file signatures and recorded confirmations. It cannot judge image content, play a movie, inspect a live site or verify Apple status. A successful check never authorizes submission. If working from the standalone document, use the worksheets and manual checks instead.
+Use a separate evidence directory per host. For `Other host` fill `host_name` with the provider name. Choose the recorded platform, fill the four HTTPS URLs, and copy a step for each instruction. Point each step to a distinct PNG or JPEG from a real test or demo. Fill its source reference, action, result and alt text. Supply the physical device, review movie and notes and mark each check true only after verifying it. The helper checks structure, file signatures and recorded confirmations. It cannot judge image content, play a movie, inspect a live site or verify Apple status. A successful check never authorizes submission. If working from the standalone document, use the worksheets and manual checks instead.
 
-Created by Rich Washburn. Version 2.0.0 · Vatican Assassin Edition. [Author](https://www.richwashburn.com) · [MIT license](LICENSE) · [Changes](CHANGELOG.md)
+Created by Rich Washburn. Version 2.1.0 · Vatican Assassin Edition. [Author](https://www.richwashburn.com) · [MIT license](LICENSE) · [Changes](CHANGELOG.md)

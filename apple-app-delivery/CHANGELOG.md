@@ -1,5 +1,12 @@
 # Changes
 
+## 2.1.0 · Vatican Assassin Edition · December 13, 2026
+
+- Start a full run with one adaptive interview after checking the environment. Add an offline, resumable brief in `assets/Start.html`. Keep private Apple contact values out of the brief.
+- Plan authorized installs and tests per device, including Duo layouts, native iPad, independent and companion Apple Watch experiences.
+- Carry the chosen hosting provider from kickoff through verification. Add alternative hosts, a portable site handoff and support for a named provider in the optional evidence checker.
+- Map numbered callouts to real captures. Add interactive demonstration patterns and a learning mission workflow. Keep the existing install name, review process, public download paths and MIT license.
+
 ## 2.0.0 · Vatican Assassin Edition · December 13, 2026
 
 - Connect the product brief, working app, tested demo, launch materials and post-release checks to one user task.
