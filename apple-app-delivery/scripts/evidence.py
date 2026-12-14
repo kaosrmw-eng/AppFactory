@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 from urllib.parse import urlsplit
 
-HOSTS = ("Base44", "OpenAI Sites", "Existing host")
+HOSTS = ("Base44", "OpenAI Sites", "Existing host", "Other host")
 PAGES = ("home", "how_to", "support", "privacy")
 CHECKS = ("task_passed", "public_images_inspected", "signed_out_routes_verified",
           "contact_tested", "privacy_reconciled", "physical_demo_watched",
@@ -16,7 +16,7 @@ STEP = dict.fromkeys(("source", "image", "action", "result", "alt"), "")
 def template():
     return {
         "app": "", "version": "", "build": "", "device_os": "",
-        "platform": "", "urls": dict.fromkeys(PAGES, ""),
+        "platform": "", "host_name": "", "urls": dict.fromkeys(PAGES, ""),
         "steps": [dict(STEP) for _ in range(3)],
         "movie": "review.mp4", "notes": "review-notes.md",
         "checks": dict.fromkeys(CHECKS, False)
@@ -45,6 +45,8 @@ def check(root, data):
         field(data, key)
     if data.get("platform") not in HOSTS:
         raise ValueError("Choose " + ", ".join(HOSTS))
+    if data["platform"] == "Other host":
+        field(data, "host_name")
     urls = data.get("urls")
     if not isinstance(urls, dict):
         raise ValueError("Missing urls")
