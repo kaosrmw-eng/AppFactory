@@ -1,4 +1,4 @@
 interface:
-  display_name: "AppFactory for iPhone and iPad"
-  short_description: "Build, test, document, launch and maintain an iOS app"
-  default_prompt: "Use $apple-app-delivery to help me refine my idea and build the first version I can try."
+  display_name: "AppFactory for iPhone, iPad and Apple Watch"
+  short_description: "Build, test, document, launch and maintain an Apple app"
+  default_prompt: "Use $apple-app-delivery to check the environment, interview me once and carry my idea through the authorized launch steps."
