@@ -8,6 +8,7 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "apple-app-delivery"
 SECTIONS = (
+    "references/kickoff.md", "references/learning.md",
     "references/idea-to-prototype.md", "assets/product-brief.md",
     "references/review-preflight.md", "references/product-and-launch.md",
     "references/native-development.md", "assets/capture-plan.md",
@@ -16,7 +17,7 @@ SECTIONS = (
     "assets/release-record.md",
 )
 FILES = (*SECTIONS, "CHANGELOG.md", "LICENSE", "README.md", "SKILL.md",
-         "agents/openai.yaml", "scripts/evidence.py")
+         "agents/openai.yaml", "scripts/evidence.py", "assets/Start.html")
 
 
 def render():
@@ -37,7 +38,7 @@ def render():
     body = re.sub(r"\[([^\]]+)\]\(((?:references|assets)/[^)]+)\)", link, body)
     parts = [title, f"**Version {version} · Vatican Assassin Edition · Rich Washburn**",
              "Attach this document to your agent. Try “Use AppFactory to take my idea through launch. "
-             "Start with one real example and carry it through testing, the website and App Review.” "
+             "Check my tools, interview me once and carry one real example through testing, the website and App Review.” "
              "All workflows and worksheets follow. Use the manual checks in this edition.",
              body.strip()]
     for content in sources.values():

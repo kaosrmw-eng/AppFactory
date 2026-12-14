@@ -65,9 +65,13 @@ class ReleaseTests(unittest.TestCase):
                 manifest.write_text(json.dumps(data))
                 result = run("check")
                 self.assertEqual(result.returncode == 0, ok, result.stderr)
-            for host in ("Base44", "OpenAI Sites"):
+            for host in ("Base44", "OpenAI Sites", "Existing host"):
                 data["platform"] = host
                 check(True)
+            data["platform"] = "Other host"
+            check(False)
+            data["host_name"] = "Sample provider"
+            check(True)
             for obj, key, value in [
                 (data, "platform", ""), (data, "steps", []), (data, "movie", "missing.mp4"),
                 (data["urls"], "privacy", data["urls"]["home"]),
