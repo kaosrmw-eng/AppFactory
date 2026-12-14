@@ -10,6 +10,7 @@ App / version / build · test run · device / OS / display · orientation · loc
 | Key interaction | | | | | | |
 | Finish | | | | | | |
 
+- For each callout record the image ID, original dimensions, target center, number and crop bounds. Verify placement after resizing, zooming and switching layouts.
 - Confirm the clean original and public derivative show the same state. Check every image for private information, legibility, rights, cropping and current labels.
 - Use actual screenshots from passing tests or verified frames from the physical demonstration. Include extra steps for setup, alternate layouts, permissions, recovery and a receiver when relevant.
 - Record the deployed guide link and test date. Check images at reading size on the smallest supported screen. Repeat the walkthrough from scratch with the published instructions.

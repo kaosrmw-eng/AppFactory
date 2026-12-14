@@ -5,6 +5,8 @@ Keep one dated record per candidate. Reconcile it with the installed app, hostin
 | Check | Version, build, URL or destination | Observed state, date and evidence | Next action |
 | --- | --- | --- | --- |
 | Product decision, scope, authority and budget | | | |
+| Environment, unavailable tools and fallback | | | |
+| Private review contact status and demo access verified | | | |
 | Source revision, scheme, team, bundle ID and archive | | | |
 | Simulator, accessibility, failure and upgrade tests | | | |
 | Physical model, OS, install, launch and completed task | | | |

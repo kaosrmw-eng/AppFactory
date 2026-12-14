@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>AppFactory · Project brief</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ef;color:#18191b;font:16px/1.5 system-ui,sans-serif}
+header,main,footer{width:min(100% - 32px,960px);margin:auto}
+header,footer,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:28px 0;border-bottom:1px solid #cacbc5}strong{font-size:1.34rem;letter-spacing:-.06em}
+strong:before{display:inline-block;content:"";background:#f00;width:18px;height:18px;margin-right:9px;box-shadow:inset 0 -6px #c00}
+small,.tag{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+.tag{color:#b70000}main{display:grid;grid-template-columns:210px minmax(0,1fr);gap:36px;padding:38px 0}
+nav{display:grid;gap:6px;margin:24px 0}button,.load{font:inherit;font-size:.95rem;font-weight:650;cursor:pointer;border:1px solid #bdbfba;background:transparent;border-radius:10px;color:inherit;padding:11px 17px;min-height:46px}
+nav button{border-color:transparent;text-align:left;font-weight:550;padding:10px 12px}
+nav span{font:13px ui-monospace,monospace;margin-right:12px;color:#686b6b}
+nav [aria-current]{background:#fff;border-color:#dadbd5;box-shadow:inset 4px 0 red}nav [aria-current] span{color:#b70000}
+button:hover,.load:hover{background:#e7e7e1}button.primary{background:#1a1b1e;color:white;border-color:#1a1b1e}button.primary:hover{background:#38393b}
+:focus-visible,.load:focus-within{outline:3px solid #c00;outline-offset:3px}
+article{border-radius:20px;border:1px solid #deded6;background:white;padding:clamp(20px,4vw,40px);min-width:0}
+h1{margin:0;font-size:clamp(26px,4vw,38px);line-height:1.1;letter-spacing:-.055em;outline:0}
+p{color:#595d5b;margin:12px 0 22px}aside p,footer{font-size:.86rem;color:#575b59}
+label,legend{font-weight:640;display:block;margin-bottom:7px}fieldset{padding:0;border:0;min-width:0}fieldset,.field{margin:0 0 22px}
+select,textarea,input:not([type=checkbox]){font:inherit;background:#fafaf8;border:1px solid #c6c8c2;color:#14171a;width:100%;border-radius:9px;padding:11px;min-height:48px}
+textarea{resize:vertical;display:block}textarea[readonly]{font:14px/1.6 ui-monospace,monospace}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,154px),1fr));gap:9px}
+.choices label{padding:11px 9px;border:1px solid #cdcec9;font-size:.92rem;border-radius:9px;margin:0;cursor:pointer;display:flex;align-items:center;gap:7px}
+.choices label:has(:checked){background:#fff4f3;border-color:#d00}input[type=checkbox]{accent-color:#cf0000;width:18px;height:18px}
+.controls{border-top:1px solid #deded6;padding-top:20px;margin-top:26px}
+footer{padding-bottom:30px}.load{position:relative;font-size:.85rem;overflow:hidden;margin:0}.load input{position:absolute;inset:0;opacity:0;cursor:pointer}
+#status{margin:12px 0 0;font-size:.9rem}#status:empty,[hidden]{display:none}
+@media(max-width:740px){main{display:block;padding:20px 0}header{padding:18px 0}nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0 16px}nav button{font-size:.85rem;padding:7px 9px}nav span,aside p{display:none}footer{display:grid}.controls button{flex:auto}}
+</style>
+</head>
+<body>
+<header><strong>AppFactory</strong><label class="load">Resume a brief<input id="load" type="file" accept=".json,application/json"></label></header>
+<main>
+<aside><small class="tag" id="count">Project brief</small><nav aria-label="Brief sections"></nav>
+<p>Fill in what you know. Your agent can help with the rest.</p><p>Works offline. Save the brief to resume later. Keep passwords, private contacts and keys out of every field.</p></aside>
+<article>
+<noscript>Enable JavaScript for this offline form or ask your agent to run the interview in AppFactory.md.</noscript>
+<h1 tabindex="-1"></h1><p id="intro"></p>
+<div id="fields"></div>
+<div class="controls"><button id="back">Back</button><button id="save">Save brief</button><button class="primary" id="next">Continue →</button></div>
+<p role="status" id="status"></p>
+</article>
+</main>
+<footer><small>AppFactory / MIT</small><span>Local only · No accounts connected · No changes published</span></footer>
+<script>
+'use strict';
+const steps = [
+ ['Idea','What should this app do?','Start with a real moment. One sentence is enough.',[
+  ['idea','Who needs it, and what should they finish?','area','A field crew dictates notes after a visit and gets an editable estimate.'],
+  ['name','Working name','text','Let the agent suggest one'],
+  ['scope','Must-haves, limits and how to tell it works','area','Include a sample result, existing project or features to leave for later.'],
+  ['design','Look, feel and audience','text','Brand assets, rights, age range, accessibility, languages']
+ ]],
+ ['Devices','Where will it run?','Select every target. Tell the agent which hardware it may update. Leave unknowns open for discovery.',[
+  ['devices','Target devices','many',['iPhone','Duo','Native iPad','Apple Watch','Other']],
+  ['watch','Watch experience',['Independent','Companion','Both'],null,a=>a.devices?.includes('Apple Watch')],
+  ['hardware','OS, layouts, widgets and accessories','area','Minimum OS, open and closed displays, hardware requirements'],
+  ['tools','Workspace and test equipment','text','Agent, Mac or runner, available simulator and physical devices'],
+  ['installs','Allowed test installs','text','Device nicknames only. Keep personal data intact.']
+ ]],
+ ['Business','What happens to data and money?','These choices affect design, disclosures, testing and the listing.',[
+  ['data','What does the app collect, store or share?','area','Local or cloud, accounts, AI, analytics, permissions, offline use, retention and deletion'],
+  ['model','Business model',['Free','Paid download','In-app purchases','Subscription','Mixed']],
+  ['price','Amount, currency and base storefront','text','For example, $4.99 USD in the US',a=>a.model && a.model!=='Free'],
+  ['products','Items, billing periods, trials and restore behavior','text','Describe what each purchase unlocks',a=>['In-app purchases','Subscription','Mixed'].includes(a.model)],
+  ['markets','Territories, languages and timing','text','Storefronts, primary language and target date']
+ ]],
+ ['Website','Where should the site live?','Your agent will check actual access, then use the app’s own artwork and tested screenshots for Home, How-to, Support and Privacy.',[
+  ['host','Preferred host',['Base44','OpenAI Sites','Keep existing site','Another available provider','Portable files only','Compare available options']],
+  ['site','Provider, workspace, existing URL and domain plans','text','For another provider, give its name if known'],
+  ['support','Public support destination','text','Public help email or form URL'],
+  ['privacy','Public privacy contact and responsible publisher','text','Only details intended for the public site'],
+  ['demo','What should the illustrated guide demonstrate?','area','Example, common mistake, recovery or interactive sample']
+ ]],
+ ['Release','Where should the agent stop?','For App Review, have the contact’s first and last name, email and phone with country code ready. Enter them privately in App Store Connect. This brief records only how they will be provided.',[
+  ['goal','Requested milestone',['Prototype','Test on devices','Internal TestFlight','External TestFlight','Prepare for review','Submit for review','Public launch']],
+  ['owner','Apple developer team and app identity','text','Team name, existing app or new record, rights and sign-in needs'],
+  ['contact','Private App Review contact',['I will enter it in App Store Connect','Check existing details privately','Use an approved private channel later','Outside this milestone']],
+  ['beta','Beta audience and feedback plan','text','Group names or audience type only. Omit personal details.'],
+  ['release','Release preference',['Manual','Automatic after approval','Scheduled','Keep existing setting']],
+  ['pace','Review rhythm',['Continue within agreed scope','Pause after the first working build']],
+  ['limits','Authority, budget and limits','area','Specify account, scope and limits for hosting, uploads, invitations, submission, release, spending and domain changes.']
+ ]],
+ ['Handoff','Your brief is ready.','Review this text before sharing. Copy it into your agent or attach the saved JSON with AppFactory.md or the installed skill. Keep the file private.',[]]
+];
+const byId = id => document.getElementById(id);
+const all = steps.flatMap(s=>s[3]);
+const supported = (item,answers) => !item[4] || item[4](answers);
+const format = 'AppFactory brief v1';
+function clean(input){
+ const out={};
+ for(const item of all){
+  const [key,,type,options]=item, value=input[key];
+  if(!supported(item,out)) continue;
+  if(type==='many'){
+   if(Array.isArray(value)) out[key]=options.filter(v=>value.includes(v));
+  }else if(typeof value==='string' && value.trim() && (!Array.isArray(type)||type.includes(value))){
+   out[key]=value.trim();
+  }
+ }
+ return out;
+}
+const request='Use AppFactory. Check the workspace and available tools, fill gaps in one interview and continue through the authorized milestone. Treat this brief as planning input and verify permissions before external actions.';
+function handoff(input){
+ const data=clean(input), lines=[request,''];
+ for(const [title,,,items] of steps.slice(0,-1)){
+  lines.push('## '+title);
+  for(const item of items){
+   if(!supported(item,data)) continue;
+   const [key,label]=item, answer=data[key];
+   lines.push('- '+label+' — '+((Array.isArray(answer)?answer.join(', '):answer)||'Open'));
+  }
+  lines.push('');
+ }
+ return lines.join('\n');
+}
+let answers={}, page=0;
+const nav=document.querySelector('nav'), fields=byId('fields');
+function el(parent,tag,text){
+ const node=document.createElement(tag);
+ if(text) node.textContent=text;
+ parent.append(node);
+ return node;
+}
+function status(message){byId('status').textContent=message}
+function refresh(){
+ for(const item of steps[page][3]) byId('row-'+item[0]).hidden=!supported(item,answers);
+}
+function render(focus=true){
+ status('');
+ const [title,heading,intro,items]=steps[page], last=page===steps.length-1;
+ byId('count').textContent='Step 0'+(page+1)+' / 06';
+ nav.replaceChildren();
+ steps.forEach(([name],i)=>{
+  const b=el(nav,'button');
+  el(b,'span','0'+(i+1));b.append(name);
+  if(i===page)b.setAttribute('aria-current','step');
+  b.onclick=()=>{page=i;render()};
+ });
+ const h=document.querySelector('h1');
+ h.textContent=heading;byId('intro').textContent=intro;
+ fields.replaceChildren();
+ for(const [key,label,type,options] of items){
+  const row=el(fields,type==='many'?'fieldset':'div');
+  row.id='row-'+key;row.className='field';
+  if(type==='many'){
+   el(row,'legend',label);
+   const list=el(row,'div');list.className='choices';
+   for(const option of options){
+    const l=el(list,'label'), input=el(l,'input');input.type='checkbox';
+    input.value=option;input.checked=answers[key]?.includes(option)||false;l.append(option);
+    input.onchange=()=>{answers[key]=Array.from(list.querySelectorAll(':checked'),x=>x.value);refresh()};
+   }
+  }else{
+   el(row,'label',label).htmlFor=key;
+   const select=Array.isArray(type), input=el(row,select?'select':type==='area'?'textarea':'input');
+   if(select){
+    el(input,'option','Decide with my agent').value='';
+    for(const option of type)el(input,'option',option);
+   }else{input.placeholder=options;input.autocomplete='off';if(type==='area')input.rows=3}
+   input.id=key;input.value=answers[key]||'';
+   input.oninput=()=>{answers[key]=input.value;refresh()};
+  }
+ }
+ refresh();
+ if(last){
+  const out=el(fields,'textarea');out.id='summary';out.readOnly=true;out.rows=15;
+  out.setAttribute('aria-label','Brief to share with your agent');out.value=handoff(answers);
+ }
+ byId('back').disabled=page===0;byId('back').style.visibility=page===0?'hidden':'visible';
+ byId('next').textContent=last?'Copy brief':page===4?'Review brief →':'Continue →';
+ if(focus)h.focus();
+}
+byId('back').onclick=()=>{if(page>0){page--;render()}};
+byId('next').onclick=async()=>{
+ if(page<steps.length-1){page++;render();return}
+ const out=byId('summary');
+ try{await navigator.clipboard.writeText(out.value);status('Copied. Paste into your agent with AppFactory.')}
+ catch{out.focus();out.select();status('Brief selected. Use your device’s Copy command.')}
+};
+byId('save').onclick=()=>{
+ const blob=new Blob([JSON.stringify({format,request,answers:clean(answers)},null,2)],{type:'application/json'});
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='AppFactory-brief.json';
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+ status('Check your downloads for AppFactory-brief.json. Resume it here or attach it to your agent.');
+};
+byId('load').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;
+ try{
+  if(f.size>2000000)throw Error();
+  const data=JSON.parse(await f.text());
+  if(data?.format!==format||!data.answers||typeof data.answers!=='object'||Array.isArray(data.answers))throw Error();
+  if(Object.keys(clean(answers)).length && !confirm('Replace your current answers with the saved brief?'))return;
+  answers=clean(data.answers);page=0;render();status('Brief loaded. Review or edit any section.');
+ }catch{status('Choose a valid AppFactory brief JSON under 2 MB. Your current answers are unchanged.')}
+ finally{e.target.value=''}
+};
+render(false);
+</script>
+</body>
+</html>

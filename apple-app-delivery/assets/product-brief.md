@@ -15,9 +15,22 @@ Use a working name. Fill what is known and record assumptions the owner can corr
 | Riskiest assumption and cheapest experiment | |
 | Product name, icon, voice, visual direction and rights | |
 | One sample journey for tests, demo, guide and store | |
-| Companion website choice (Base44 / OpenAI Sites / existing), project and audience | |
+| Companion website choice (Base44 / OpenAI Sites / existing / verified alternative / portable), project and audience | |
 | Home, illustrated How-to, Support contact and Privacy owner | |
 | Intended milestone, beta audience, release mode and existing authority | |
+
+## Launch decisions
+
+Reuse answers from kickoff. Leave private contact values, tester lists and credentials out of this file.
+
+- Agent, available tools, connected providers, missing access and fallback
+- Device families and display states, minimum OS, companion requirements and allowed test installs
+- Audience, age, permissions, providers, retention, deletion and data flows to verify
+- Price, currency, base storefront, purchases, locales, territories and timing
+- Team, product identity, rights, public support and privacy destinations
+- Private review contact status (pending / owner enters / verified in Apple), sign-in and demo readiness
+- Host, domain, canonical URL, who may see each version and deployment limits
+- Requested stop, checkpoints, beta scope, release setting, existing grants and cost ceiling
 
 ## First iteration
 
